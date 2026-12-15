@@ -3,26 +3,64 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Stuti Dani — Games</title>
-    <meta name="description" content="Mobile games by Stuti Dani." />
+    <title>Stuti Dani · Mobile games</title>
+    <meta name="description" content="Bright, friendly mobile games by Stuti Dani." />
+    <meta name="theme-color" content="#1a0b3d" />
     <link rel="icon" href="peekaboom/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;600;700&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main>
-      <h1>Stuti Dani</h1>
-      <p class="meta">Mobile games</p>
+    <header class="hero">
+      <div class="wrap">
+        <nav class="nav">
+          <a class="brand" href="./">
+            <span class="brand-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            Stuti Dani
+          </a>
+          <a class="nav-link" href="mailto:stutidyer22@gmail.com">Contact</a>
+        </nav>
 
-      <div class="card" style="margin-top: 2rem">
-        <img src="peekaboom/icon.png" alt="" />
-        <div>
-          <h2>Peekaboom</h2>
-          <p>Peek, remember, smash the tiles. A bright memory puzzle game.</p>
-          <p><a href="peekaboom/privacy/">Privacy policy</a></p>
+        <div class="hero-body">
+          <div>
+            <p class="eyebrow">Indie developer</p>
+            <h1>Bright little games for your phone</h1>
+            <p class="lead">Made with care. No accounts, no clutter, just play.</p>
+          </div>
         </div>
       </div>
+    </header>
 
-      <footer>Contact: <a href="mailto:stutidyer22@gmail.com">stutidyer22@gmail.com</a></footer>
+    <main>
+      <div class="wrap apps">
+        <h2 class="section-title">Games</h2>
+        <div class="app-card">
+          <img src="peekaboom/icon.png" alt="Peekaboom app icon" />
+          <div>
+            <h3>Peekaboom</h3>
+            <p>
+              Peek at the board, remember where things hide, then smash the matching tiles. Five
+              worlds, a Daily Challenge and Endless mode.
+            </p>
+            <div class="buttons">
+              <a class="btn primary" href="peekaboom/privacy/">Privacy policy</a>
+              <a class="btn ghost" href="mailto:stutidyer22@gmail.com">Support</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <span>© 2026 Stuti Dani</span>
+        <span><a href="mailto:stutidyer22@gmail.com">stutidyer22@gmail.com</a></span>
+      </div>
+    </footer>
   </body>
 </html>
